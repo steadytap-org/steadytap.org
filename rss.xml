@@ -6,54 +6,14 @@
     <atom:link href="https://steadytap.org/rss.xml" rel="self" type="application/rss+xml" />
     <description>Free, plain-English tech and scam-safety guides for older adults and the families who help them, plus our weekly newsletter editions.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:00:00 GMT</lastBuildDate>
     <item>
-      <title>Newsletter: Android&apos;s new update adds hearing aid controls and safety locks</title>
-      <link>https://steadytap.org/newsletter/archive/2026-12-23/</link>
-      <guid isPermaLink="true">https://steadytap.org/newsletter/archive/2026-12-23/</guid>
-      <description>Plus: fake holiday setup fees, a $16M Klarna order, and a 2-minute photo backup tip.</description>
-      <category>Newsletter</category>
-      <pubDate>Wed, 23 Dec 2026 14:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Renewing Your Passport Online? How to Avoid Fake Passport Websites</title>
-      <link>https://steadytap.org/guides/fake-passport-website-scam/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/fake-passport-website-scam/</guid>
-      <description>Renewing or applying for a passport? Skip search ads and type Travel.State.gov yourself. Official government sites end in .gov, and forms and appointments are free.</description>
+      <title>AI Scams: Voice Clones and Fake Videos</title>
+      <link>https://steadytap.org/guides/ai-scams/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/ai-scams/</guid>
+      <description>Spot voice-clone calls, deepfake videos, and fake investment ads.</description>
       <category>Guide</category>
-      <pubDate>Tue, 22 Dec 2026 14:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>My Streaming Bill Went Up. How Do I Switch to a Cheaper Plan?</title>
-      <link>https://steadytap.org/guides/streaming-bill-went-up/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/streaming-bill-went-up/</guid>
-      <description>Your streaming bill went up? See how to switch to a cheaper plan, or cancel, on Netflix, Disney+, Hulu, HBO Max, Peacock, and YouTube TV.</description>
-      <category>Guide</category>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>How Do I Set Up a New iPad or Android Tablet?</title>
-      <link>https://steadytap.org/guides/set-up-new-tablet/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/set-up-new-tablet/</guid>
-      <description>Step-by-step setup for a new iPad or Android tablet: Wi-Fi, your own account, moving photos, bigger text, and safety basics.</description>
-      <category>Guide</category>
-      <pubDate>Sun, 20 Dec 2026 14:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Is That “Activate Your Device” Number Real? How to Spot Fake Setup Support</title>
-      <link>https://steadytap.org/guides/fake-device-setup-scam/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/fake-device-setup-scam/</guid>
-      <description>Setting up a new TV, Roku, printer, or tablet is free. If a website or phone number asks you to pay to activate it, hang up and close the page.</description>
-      <category>Guide</category>
-      <pubDate>Sun, 20 Dec 2026 14:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>A Caller Says I Missed Jury Duty. Is It a Scam?</title>
-      <link>https://steadytap.org/guides/jury-duty-scam/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/jury-duty-scam/</guid>
-      <description>A caller says you missed jury duty and must pay a fine or be arrested? Hang up. Courts never ask you to pay over the phone.</description>
-      <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Can I Call for Help with a Smart Speaker?</title>
@@ -61,55 +21,47 @@
       <guid isPermaLink="true">https://steadytap.org/guides/call-for-help-smart-speaker/</guid>
       <description>Call family by voice, and what smart speakers can and cannot do in an emergency.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Got a New Phone, Tablet, or Smart Speaker for the Holidays? Start Here</title>
-      <link>https://steadytap.org/guides/new-device-start-here/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/new-device-start-here/</guid>
-      <description>A first-day checklist for a new phone, tablet, or smart speaker: set it up, update it, lock it down, and skip surprise bills.</description>
+      <title>How Can My Phone Show Captions When Someone Talks to Me?</title>
+      <link>https://steadytap.org/guides/captions-in-person/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/captions-in-person/</guid>
+      <description>Have your phone show captions when people talk to you in person, with iPhone Live Captions or Android Live Transcribe.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Got a Text About an Unpaid Toll? How to Tell If It’s a Scam</title>
-      <link>https://steadytap.org/guides/fake-toll-text-scam/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/fake-toll-text-scam/</guid>
-      <description>A text says you owe a road toll? Don&apos;t tap the link. Check your toll account yourself, then report the text.</description>
+      <title>How Do I Pay Safely When I Shop Online?</title>
+      <link>https://steadytap.org/guides/pay-safely-online/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/pay-safely-online/</guid>
+      <description>Pick the safest way to pay online: why a credit card usually protects you most, when to use Apple Pay, Google Pay, or a virtual card, and why payment apps are only for people you know.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>How Can Family Help With My Phone or Smart Home From Far Away?</title>
-      <link>https://steadytap.org/guides/help-from-afar/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/help-from-afar/</guid>
-      <description>Let family you trust see your screen on a call or help with your smart home, and keep strangers out.</description>
+      <title>How Do I Set Up a New Android Phone and Move My Contacts and Photos?</title>
+      <link>https://steadytap.org/guides/new-android-setup/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/new-android-setup/</guid>
+      <description>Move your contacts, photos, texts, apps, and phone number to a new Android phone, like a Samsung Galaxy or Google Pixel.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>How Can I Exercise My Brain with Tech?</title>
-      <link>https://steadytap.org/guides/brain-games-tech/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/brain-games-tech/</guid>
-      <description>Free puzzle and word games for your phone or tablet, plus game systems to buy, and how to set them up.</description>
+      <title>How Do I Set Up a New iPhone and Move Everything From My Old One?</title>
+      <link>https://steadytap.org/guides/new-iphone-setup/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/new-iphone-setup/</guid>
+      <description>Set up a new iPhone with Quick Start and move your photos, contacts, apps, messages, and phone number from your old one.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>How Do I Make My Phone Battery Last Longer?</title>
-      <link>https://steadytap.org/guides/phone-battery-last-longer/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/phone-battery-last-longer/</guid>
-      <description>Battery saver, screen settings, and charging habits that make a charge last all day.</description>
+      <title>How Do I Set Up a Phone or Tablet for a Parent?</title>
+      <link>https://steadytap.org/guides/set-up-phone-for-parent/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/set-up-phone-for-parent/</guid>
+      <description>Get a new phone or tablet ready for a parent: easier to read, a simpler screen, family favorites, and fewer scam calls.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>How Do I Save Money on Cable and Streaming TV?</title>
-      <link>https://steadytap.org/guides/save-money-on-tv/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/save-money-on-tv/</guid>
-      <description>Lower your cable bill and spend less on streaming apps.</description>
-      <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
       <title>How Do I Set Up an Apple HomeView or HomePod mini?</title>
@@ -117,7 +69,7 @@
       <guid isPermaLink="true">https://steadytap.org/guides/set-up-homeview-homepod/</guid>
       <description>Set up an Apple HomeView or HomePod mini with your iPhone or iPad, add family members, and pick privacy settings.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
       <title>How Do I Set Up an Echo or Echo Show?</title>
@@ -125,7 +77,15 @@
       <guid isPermaLink="true">https://steadytap.org/guides/set-up-echo/</guid>
       <description>Set up an Echo or Echo Show, connect Wi-Fi, and link your Amazon account.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How Do I Share Photos With Family Who Don’t Have an iPhone?</title>
+      <link>https://steadytap.org/guides/share-photos-android-family/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/share-photos-android-family/</guid>
+      <description>Share clear photos from your iPhone with family on Android phones, by text or with a link.</description>
+      <category>Guide</category>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
       <title>How Do I Show My Photos on an Echo Show?</title>
@@ -133,87 +93,127 @@
       <guid isPermaLink="true">https://steadytap.org/guides/echo-show-photos/</guid>
       <description>Show your family photos on an Echo Show, and let family add more.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>How Do I Use AirPods Pro 3 as a Hearing Aid and Hearing Protection?</title>
-      <link>https://steadytap.org/guides/airpods-hearing-aid/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/airpods-hearing-aid/</guid>
-      <description>Turn on the Hearing Test, Hearing Aid, Conversation Boost, and Hearing Protection on AirPods Pro 3 or Pro 2.</description>
+      <title>How Do I Track a Package Safely?</title>
+      <link>https://steadytap.org/guides/track-a-package/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/track-a-package/</guid>
+      <description>Track a package from your store or the real delivery website, get free delivery notices, and know what to do if it says Delivered but isn’t there.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>How to Back Up Your Phone’s Photos</title>
-      <link>https://steadytap.org/guides/back-up-photos/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/back-up-photos/</guid>
-      <description>Keep a safe copy of your photos with iCloud or Google Photos.</description>
+      <title>How Do I Turn On Bank and Card Alerts on My Phone?</title>
+      <link>https://steadytap.org/guides/bank-alerts/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/bank-alerts/</guid>
+      <description>Turn on bank and card alerts in your bank’s app so you get a notice for every charge, and know what a real alert looks like.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>How to Block Spam Calls and Texts</title>
-      <link>https://steadytap.org/guides/block-spam-calls/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/block-spam-calls/</guid>
-      <description>Block a number and filter spam calls and texts on iPhone or Android.</description>
+      <title>How to Email a Photo</title>
+      <link>https://steadytap.org/guides/email-a-photo/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/email-a-photo/</guid>
+      <description>Send a photo by email from iPhone Mail or the Gmail app.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>How to Hear Calls Better: Captions and Hearing Aids</title>
-      <link>https://steadytap.org/guides/call-captions/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/call-captions/</guid>
-      <description>See captions on calls and videos, and connect hearing aids.</description>
+      <title>How to Fix Wi-Fi: 5 Checks to Try First</title>
+      <link>https://steadytap.org/guides/fix-wifi/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/fix-wifi/</guid>
+      <description>Five simple checks to fix Wi-Fi before you call anyone.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>How to Join a Zoom Call for Family or Club</title>
-      <link>https://steadytap.org/guides/zoom-call/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/zoom-call/</guid>
-      <description>Join a Zoom call from a link, with or without an account.</description>
+      <title>How to Join a Doctor’s Video Visit (Telehealth)</title>
+      <link>https://steadytap.org/guides/telehealth-visit/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/telehealth-visit/</guid>
+      <description>Get ready for and join a doctor’s video visit, step by step.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>How to Make Text Bigger on Your Phone</title>
-      <link>https://steadytap.org/guides/bigger-text/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/bigger-text/</guid>
-      <description>Make words bigger and easier to read on iPhone or Android.</description>
+      <title>How to Order Groceries Online</title>
+      <link>https://steadytap.org/guides/order-groceries-online/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/order-groceries-online/</guid>
+      <description>Order groceries online for delivery or pickup.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>How to Reset a Forgotten Password Safely</title>
-      <link>https://steadytap.org/guides/reset-password/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/reset-password/</guid>
-      <description>Reset a forgotten password the safe way, without getting locked out or tricked.</description>
+      <title>How to Print from Your Phone or Tablet</title>
+      <link>https://steadytap.org/guides/print-from-phone/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/print-from-phone/</guid>
+      <description>Print photos, emails, and documents from your phone over Wi-Fi.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>How to Set Reminders With Your Voice</title>
-      <link>https://steadytap.org/guides/voice-reminders/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/voice-reminders/</guid>
-      <description>Set reminders by voice with Siri, Google, or Alexa.</description>
+      <title>How to Refill a Prescription Online</title>
+      <link>https://steadytap.org/guides/refill-prescription-online/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/refill-prescription-online/</guid>
+      <description>Request a prescription refill in your pharmacy’s app or website.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>How to Set Up a Recovery Contact So You Never Get Locked Out</title>
-      <link>https://steadytap.org/guides/recovery-contact/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/recovery-contact/</guid>
-      <description>Pick a trusted person who can help you get back into your Apple or Google account if you’re locked out.</description>
+      <title>How to Scan a QR Code</title>
+      <link>https://steadytap.org/guides/scan-qr-code/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/scan-qr-code/</guid>
+      <description>Scan a QR code with your phone camera, and check it before you tap.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>How to Set Up Emergency Contacts and Medical ID</title>
-      <link>https://steadytap.org/guides/medical-id/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/medical-id/</guid>
-      <description>Add emergency contacts and health notes responders can see.</description>
+      <title>How to Spot a Fake Shopping Website</title>
+      <link>https://steadytap.org/guides/fake-shopping-site/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/fake-shopping-site/</guid>
+      <description>Five quick checks to spot a fake online store before you buy.</description>
       <category>Guide</category>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Tell If a Photo or Video Is AI-Made</title>
+      <link>https://steadytap.org/guides/spot-ai-photos-videos/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/spot-ai-photos-videos/</guid>
+      <description>Simple checks to tell if a photo or video was made by AI.</description>
+      <category>Guide</category>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Turn On Emergency SOS and Fall Detection</title>
+      <link>https://steadytap.org/guides/fall-detection-sos/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/fall-detection-sos/</guid>
+      <description>Turn on Emergency SOS, and fall detection on a watch, to call for help fast.</description>
+      <category>Guide</category>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Watch Shows on a Streaming TV App</title>
+      <link>https://steadytap.org/guides/streaming-tv/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/streaming-tv/</guid>
+      <description>Add streaming apps to your TV and sign in, on Roku, Fire TV, or Google TV.</description>
+      <category>Guide</category>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>I Won a Prize, but I Have to Pay a Fee. Is It a Scam?</title>
+      <link>https://steadytap.org/guides/prize-scam/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/prize-scam/</guid>
+      <description>Real prizes are free. If you have to pay a fee, taxes, or shipping to get a prize, it’s a scam. Spot it, stop it, and know what to do if you already paid.</description>
+      <category>Guide</category>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Newsletter: Android&apos;s new update adds hearing aid controls and safety locks</title>
+      <link>https://steadytap.org/newsletter/archive/2026-12-23/</link>
+      <guid isPermaLink="true">https://steadytap.org/newsletter/archive/2026-12-23/</guid>
+      <description>Plus: fake holiday setup fees, a $16M Klarna order, and a 2-minute photo backup tip.</description>
+      <category>Newsletter</category>
+      <pubDate>Wed, 23 Dec 2026 14:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Newsletter: A big iPhone update is out. It fixes more than 100 security problems</title>
