@@ -6,7 +6,23 @@
     <atom:link href="https://steadytap.org/rss.xml" rel="self" type="application/rss+xml" />
     <description>Free, plain-English tech and scam-safety guides for older adults and the families who help them, plus our weekly newsletter editions.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How Do I Return a Gift or Get My Money Back?</title>
+      <link>https://steadytap.org/guides/return-a-gift/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/return-a-gift/</guid>
+      <description>Returning a holiday gift? Find your receipt, check the store&apos;s return rules, keep your return receipt, and know what to do if a refund never comes.</description>
+      <category>Guide</category>
+      <pubDate>Sun, 27 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How Do I Set Up a New Smartwatch?</title>
+      <link>https://steadytap.org/guides/smartwatch-basics/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/smartwatch-basics/</guid>
+      <description>Set up a new smartwatch: pair an Apple Watch, Pixel Watch, or Galaxy Watch with your phone, make the words bigger, and set up emergency help.</description>
+      <category>Guide</category>
+      <pubDate>Sun, 27 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>AI Scams: Voice Clones and Fake Videos</title>
       <link>https://steadytap.org/guides/ai-scams/</link>
@@ -188,22 +204,6 @@
       <link>https://steadytap.org/guides/fall-detection-sos/</link>
       <guid isPermaLink="true">https://steadytap.org/guides/fall-detection-sos/</guid>
       <description>Turn on Emergency SOS, and fall detection on a watch, to call for help fast.</description>
-      <category>Guide</category>
-      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>How to Watch Shows on a Streaming TV App</title>
-      <link>https://steadytap.org/guides/streaming-tv/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/streaming-tv/</guid>
-      <description>Add streaming apps to your TV and sign in, on Roku, Fire TV, or Google TV.</description>
-      <category>Guide</category>
-      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>I Won a Prize, but I Have to Pay a Fee. Is It a Scam?</title>
-      <link>https://steadytap.org/guides/prize-scam/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/prize-scam/</guid>
-      <description>Real prizes are free. If you have to pay a fee, taxes, or shipping to get a prize, it’s a scam. Spot it, stop it, and know what to do if you already paid.</description>
       <category>Guide</category>
       <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
