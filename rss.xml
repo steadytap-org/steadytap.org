@@ -6,7 +6,15 @@
     <atom:link href="https://steadytap.org/rss.xml" rel="self" type="application/rss+xml" />
     <description>Free, plain-English tech and scam-safety guides for older adults and the families who help them, plus our weekly newsletter editions.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 14:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How Do I Get Ready for Tax Season With My Phone?</title>
+      <link>https://steadytap.org/guides/get-ready-for-tax-season/</link>
+      <guid isPermaLink="true">https://steadytap.org/guides/get-ready-for-tax-season/</guid>
+      <description>Get ready for tax season early: sign in to your free IRS online account, list your tax papers, and check your direct deposit details.</description>
+      <category>Guide</category>
+      <pubDate>Mon, 28 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>How Do I Return a Gift or Get My Money Back?</title>
       <link>https://steadytap.org/guides/return-a-gift/</link>
@@ -196,14 +204,6 @@
       <link>https://steadytap.org/guides/spot-ai-photos-videos/</link>
       <guid isPermaLink="true">https://steadytap.org/guides/spot-ai-photos-videos/</guid>
       <description>Simple checks to tell if a photo or video was made by AI.</description>
-      <category>Guide</category>
-      <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>How to Turn On Emergency SOS and Fall Detection</title>
-      <link>https://steadytap.org/guides/fall-detection-sos/</link>
-      <guid isPermaLink="true">https://steadytap.org/guides/fall-detection-sos/</guid>
-      <description>Turn on Emergency SOS, and fall detection on a watch, to call for help fast.</description>
       <category>Guide</category>
       <pubDate>Thu, 24 Dec 2026 14:00:00 GMT</pubDate>
     </item>
