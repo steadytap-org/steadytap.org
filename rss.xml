@@ -6,7 +6,15 @@
     <atom:link href="https://steadytap.org/rss.xml" rel="self" type="application/rss+xml" />
     <description>Free, plain-English tech and scam-safety guides for older adults and the families who help them, plus our weekly newsletter editions.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 14:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Newsletter: Gmail stops pulling in some other email accounts in January</title>
+      <link>https://steadytap.org/newsletter/archive/2026-12-30/</link>
+      <guid isPermaLink="true">https://steadytap.org/newsletter/archive/2026-12-30/</guid>
+      <description>Plus: a warning about callers who want your bank card, and a two-minute way to read small print.</description>
+      <category>Newsletter</category>
+      <pubDate>Wed, 30 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>How Do I Get Ready for Tax Season With My Phone?</title>
       <link>https://steadytap.org/guides/get-ready-for-tax-season/</link>
